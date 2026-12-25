@@ -56,6 +56,7 @@ AND GENERAL PROBLEMS THAT I HAVE SOLVED IN CODEFORCES , LEETCODE AND GFG
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0022-generate-parentheses) |
 | [0856-score-of-parentheses](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0856-score-of-parentheses) |
@@ -67,6 +68,7 @@ AND GENERAL PROBLEMS THAT I HAVE SOLVED IN CODEFORCES , LEETCODE AND GFG
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0041-first-missing-positive) |
 | [0219-contains-duplicate-ii](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0219-contains-duplicate-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -129,6 +131,7 @@ AND GENERAL PROBLEMS THAT I HAVE SOLVED IN CODEFORCES , LEETCODE AND GFG
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/kowshiii1208/competitive_programming_with_Java/tree/master/0219-contains-duplicate-ii) |
 ## Matrix
 |  |
